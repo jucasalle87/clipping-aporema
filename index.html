@@ -3,42 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
+<meta name="robots" content="noindex, nofollow">
 <title>Arquivo do Clipping Aporema</title>
 <style>
-:root{--bg:#f7f7f7;--surface:#fff;--ink:#0f1f2e;--muted:#55626e;--line:#d8dde1;--accent:#0f1f2e;--accent-ink:#fff;--link:#24496b;--fd:"Source Serif 4",Georgia,"Times New Roman",serif;--fb:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#0c141c;--surface:#131d27;--ink:#e6ebf0;--muted:#94a3b0;--line:#26343f;--accent:#a9b8c6;--accent-ink:#0c141c;--link:#a9c4dd;color-scheme:dark}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);line-height:1.6;overflow-wrap:break-word}
-main{max-width:760px;margin:0 auto;padding:24px 16px 64px}a{color:var(--link)}
-.brand{background:#f7f7f7;border-radius:8px;padding:12px 20px;display:inline-block;margin:20px 0}.brand img{display:block;width:100%;max-width:280px;height:auto}
-h1{font-family:var(--fd);font-size:2rem;line-height:1.2;margin:0 0 8px;text-wrap:balance}
-.brand{margin:16px 0 24px}h2{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:32px 0 12px}
-.latest{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:20px}
-.latest h3{margin:0 0 4px;font-family:var(--fd);font-size:1.2rem}.period{color:var(--muted);font-size:.9rem;margin:0 0 12px}.hl{margin:0 0 6px;font-weight:600}
-.latest ul{margin:0 0 16px;padding-left:1.1rem}.latest li{margin-bottom:4px}
-.open{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;padding:8px 14px;border-radius:6px;font-weight:600}
-.old{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}.old a{color:var(--ink);font-weight:600}.old span{color:var(--muted);font-size:.9rem}
+:root{--bg:#f7f7f7;--surface:#fff;--ink:#0f1f2e;--muted:#55626e;--line:#d8dde1;--accent:#0f1f2e;--accent-ink:#fff;--font-display:"Source Serif 4",Georgia,"Times New Roman",serif;--font-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0c141c;--surface:#131d27;--ink:#e6ebf0;--muted:#94a3b0;--line:#26343f;--accent:#a9b8c6;--accent-ink:#0c141c;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.55}
+main{max-width:720px;margin:0 auto;padding:40px 16px 64px}
+.brand{background:#f7f7f7;border-radius:8px;padding:12px 20px;display:inline-block;margin-bottom:24px}
+.brand img{display:block;width:100%;max-width:280px;height:auto}
+h1{font-family:var(--font-display);font-size:2rem;line-height:1.15;margin:0 0 8px;text-wrap:balance}
+h2{font-family:var(--font-display);font-size:1.35rem;margin:36px 0 12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:1rem;margin:24px 0 8px}
+.meta,.lead{color:var(--muted);margin:0 0 24px}
+a{color:inherit}
+.back{display:inline-block;margin-bottom:16px;font-size:.92rem}
+ol,ul{padding-left:1.2rem}
+li{margin-bottom:10px}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--surface)}
+h2.sec{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:0;font-family:var(--font-body);margin:32px 0 12px}
+.edition{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px;margin-bottom:12px}
+.edition.latest{border-left:4px solid var(--accent)}
+.edition h3{margin:0 0 4px;font-family:var(--font-display);font-size:1.2rem}
+.edition .period{color:var(--muted);font-size:.9rem;margin:0 0 12px}
+.edition .hl{margin:0 0 6px;font-weight:600}
+.edition ul{margin:0 0 16px}
+.edition li{margin-bottom:4px}
+.open{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;padding:8px 14px;border-radius:6px;font-weight:600;font-size:.95rem}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </style>
 </head>
 <body>
 <main>
-<div class="brand"><img src="logo.jpg" alt="Aporema"></div>
-<h1>Arquivo do Clipping Aporema</h1>
-<h2>Edição mais recente</h2>
-<article class="latest">
-<h3>7ª edição</h3>
-<p class="period">14/12 a 21/12/2026, publicada em 21/12/2026</p>
+<header><div class="brand"><img alt="Aporema" src="logo.jpg"></div><h1>Arquivo do Clipping Aporema</h1></header>
+<h2 class="sec">Edição mais recente</h2>
+<article class="edition latest">
+<h3>8ª edição</h3>
+<p class="period">21/12 a 28/12/2026</p>
 <p class="hl">Destaques:</p>
-<ul><li>CNJ cria a Câmara de Conformidade de Precatórios, que pode suspender pagamentos a pedido do ente devedor.</li><li>Raízen conclui a recuperação extrajudicial e busca novos sócios para a distribuição.</li><li>Banco do Brasil coloca à venda carteiras de crédito vencido de até R$ 10 bilhões.</li><li>Oi publica edital da UPI Tahto, com preço mínimo de R$ 130 milhões.</li></ul>
-<a class="open" href="edicao-07.html">Abrir a edição</a>
+<ul>
+<li>Casas Bahia apresenta plano de recuperação judicial para cerca de R$ 17,3 bilhões em dívidas.</li>
+<li>Diários Associados obtêm liminar em pedido de recuperação judicial de 19 empresas, com passivo de R$ 313,5 milhões.</li>
+<li>Grupo Vega, de sementes e insumos no RS, pede recuperação judicial com dívida de cerca de R$ 983 milhões.</li>
+<li>Braskem tem mais 30 dias para apresentar o plano final de recuperação extrajudicial.</li>
+</ul>
+<a class="open" href="edicao-08.html">Abrir a edição</a>
 </article>
-<h2>Edições anteriores</h2>
-<div class="old"><a href="edicao-06.html">6ª edição</a><span>07/12 a 14/12/2026</span></div>
-<div class="old"><a href="edicao-05.html">5ª edição</a><span>30/11 a 07/12/2026</span></div>
-<div class="old"><a href="edicao-04.html">4ª edição</a><span>23/11 a 30/11/2026</span></div>
-<div class="old"><a href="edicao-03.html">3ª edição</a><span>16/11 a 23/11/2026</span></div>
-<div class="old"><a href="edicao-02.html">2ª edição</a><span>10/11 a 16/11/2026</span></div>
-<div class="old"><a href="edicao-01.html">1ª edição</a><span>26/10 a 10/11/2026</span></div>
+<h2 class="sec">Edições anteriores</h2>
+<article class="edition"><h3>7ª edição</h3><p class="period">14/12 a 21/12/2026 · <a href="edicao-07.html">Abrir a edição</a></p></article>
+<article class="edition"><h3>6ª edição</h3><p class="period">07/12 a 14/12/2026 · <a href="edicao-06.html">Abrir a edição</a></p></article>
+<article class="edition"><h3>5ª edição</h3><p class="period">30/11 a 07/12/2026 · <a href="edicao-05.html">Abrir a edição</a></p></article>
+<article class="edition"><h3>4ª edição</h3><p class="period">23/11 a 30/11/2026 · <a href="edicao-04.html">Abrir a edição</a></p></article>
+<article class="edition"><h3>3ª edição</h3><p class="period">16/11 a 23/11/2026 · <a href="edicao-03.html">Abrir a edição</a></p></article>
+<article class="edition"><h3>2ª edição</h3><p class="period">10/11 a 16/11/2026 · <a href="edicao-02.html">Abrir a edição</a></p></article>
+<article class="edition"><h3>1ª edição</h3><p class="period">26/10 a 10/11/2026 · <a href="edicao-01.html">Abrir a edição</a></p></article>
 </main>
 </body>
 </html>
